@@ -202,3 +202,87 @@ main.preview {
     min-width: 0;
   }
 }
+
+main.gate {
+  width: min(740px, 92%);
+  margin: 0 auto;
+  padding: clamp(18px, 5vh, 54px) 0;
+}
+.gateBrand,
+.gateChoices {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.gateBrand {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  margin-bottom: 20px;
+}
+.gatePaper {
+  padding: clamp(18px, 4vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 12px 44px #10294408;
+}
+.gateLabel {
+  font-size: 13px;
+  color: var(--link);
+  font-weight: 650;
+}
+.gatePaper h1 {
+  font-size: clamp(25px, 4vw, 36px);
+  line-height: 1.14;
+  letter-spacing: -0.045em;
+  margin: 8px 0 14px;
+}
+.gatePaper p {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--soft);
+}
+.gateProof {
+  padding: 18px 20px;
+  background: #f2f7ff;
+  border-radius: 12px;
+  margin: 20px 0 24px;
+}
+.gateProof h2 {
+  font-size: 18px;
+  letter-spacing: -0.03em;
+}
+.gateProof p {
+  font-size: 14px;
+  margin-top: 10px;
+}
+.gateProof b {
+  color: #103667;
+}
+.gateChoices {
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.gateChoices button.primary {
+  padding: 14px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: normal;
+}
+.gateChoices a {
+  color: var(--link);
+}
+@media (max-width: 620px) {
+  .gateChoices > * {
+    width: 100%;
+  }
+  .gateProof {
+    padding: 14px;
+  }
+  .gateChoices button.primary {
+    padding: 12px 6px;
+    font-size: 14px;
+  }
+}

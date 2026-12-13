@@ -12,6 +12,64 @@ import scenarios from "./scenarios.json";
 
 import { StorageLab, ReceiptLab, Settlement } from "./Labs";
 const pages = ["Pricing", "Storage", "Receipts", "Stripe & AI"];
+function Welcome() {
+  const [entered, enter] = useState(false);
+  if (entered) return <Preview />;
+  return (
+    <main className="gate">
+      <div className="gateBrand">
+        <img src="./icon.svg" width="36" height="36" alt="" />
+        CommonByte
+      </div>
+      <div className="gatePaper">
+        <div className="gateLabel">Live browser demo</div>
+        <h1>Before you explore CommonByte</h1>
+        <p>
+          Try shared pricing, deduplicate a file and verify a signed receipt
+          right in your browser. Your files stay on this device. The Stripe and
+          AI walkthrough shows recorded results.
+        </p>
+        <div className="gateProof">
+          <h2>The full application runs locally</h2>
+          <p>
+            CommonByte stores files in tenant-isolated workspaces, shares
+            approved public blocks and signs time-weighted charges. Its local AI
+            auditor explains bills and forecasts savings from verified records.
+          </p>
+          <p>
+            In our Stripe sandbox, a declined <b>$4.00</b> payment succeeded on
+            retry. A signed webhook confirmed payment. We then damaged one
+            shared block. CommonByte blocked three affected downloads and issued
+            a <b>$0.34 Stripe Credit Note</b> for Atlas.
+          </p>
+          <p>
+            We also reconciled <b>150 metered units</b> with a{" "}
+            <b>$20.50 renewal preview</b> including membership.
+          </p>
+        </div>
+        <div className="gateChoices">
+          <button
+            className="primary"
+            onClick={() => {
+              window.scrollTo(0, 0);
+              enter(true);
+            }}
+          >
+            Okay, continue to browser demo
+          </button>
+          <a
+            href="https://github.com/saqibsiddiq/commonbyte#local-quick-start"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Run the full app locally ↗
+          </a>
+        </div>
+      </div>
+    </main>
+  );
+}
+
 function Preview() {
   const [tab, choose] = useState(0);
   const [mask, setMask] = useState(7);
@@ -100,4 +158,4 @@ function Preview() {
     </main>
   );
 }
-createRoot(document.getElementById("root")!).render(<Preview />);
+createRoot(document.getElementById("root")!).render(<Welcome />);

@@ -14,6 +14,12 @@ with sync_playwright() as p:
         page.on("console", lambda e: print(e.text[:120]) if e.type == "error" else None)
         print(page.goto(url).status, errors)
         page.set_default_timeout(4000)
+        gate = page.get_by_role("button", name="Okay, continue to browser demo")
+        expect(gate).to_be_visible()
+        expect(page.locator(".previewLead")).to_have_count(0)
+        expect(page.locator(".gateProof")).to_contain_text("$0.34 Stripe Credit Note")
+        assert page.evaluate("document.documentElement.scrollWidth") <= width
+        gate.click()
         page.locator(".previewLead").wait_for()
         assert "$4.00" in page.locator(".previewLead").inner_text()
         for i, amt in [(2, "$5.00"), (1, "$8.00"), (2, "$5.00"), (1, "$4.00")]:
@@ -74,6 +80,8 @@ with sync_playwright() as p:
             )
             assert page.locator("video").evaluate("v=>v.currentTime") > 112
         click("Reset")
+        page.reload()
+        expect(gate).to_be_visible()
         assert not errors, errors
         print(width, "ok")
     b.close()
