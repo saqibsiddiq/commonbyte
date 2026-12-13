@@ -77,3 +77,128 @@ main.preview {
     font-size: 14px;
   }
 }
+.labNav,
+.labActions,
+.demoLab h2,
+.demoLab label {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.labNav {
+  margin: 18px 0 0;
+  gap: 4px;
+}
+.labNav button {
+  background: transparent;
+  border-color: transparent;
+  font-size: 14px;
+}
+.labNav button[aria-pressed="true"] {
+  background: var(--ink);
+  color: white;
+}
+.labNav button:hover {
+  border-color: var(--stroke);
+}
+.demoLab {
+  margin: 22px auto;
+  padding: clamp(18px, 3vw, 38px);
+  overflow-wrap: anywhere;
+}
+.demoLab h2 {
+  font-size: clamp(20px, 3vw, 27px);
+  letter-spacing: -0.04em;
+}
+.demoLab h2 svg {
+  color: var(--blue);
+}
+.demoLab p,
+.demoLab label {
+  font-size: 15px;
+  color: var(--soft);
+  line-height: 1.6;
+  margin: 16px 0;
+  max-width: 84ch;
+}
+.demoLab p.pass {
+  color: var(--good);
+}
+.demoLab p.fail {
+  color: var(--error);
+}
+.demoLab hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 26px 0;
+}
+.labStats,
+.film {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 24px 0;
+  gap: 20px;
+}
+.labStats {
+  padding: 24px;
+  background: var(--canvas);
+  border-radius: 12px;
+  color: var(--muted);
+}
+.labStats b {
+  display: block;
+  font-size: clamp(20px, 2.1vw, 30px);
+  color: var(--ink);
+  letter-spacing: -0.035em;
+}
+.demoLab input {
+  max-width: 100%;
+}
+.demoLab input[type="range"] {
+  width: min(95%, 420px);
+}
+.film {
+  grid-template-columns: 2fr 1fr;
+}
+.film video {
+  width: 100%;
+  border-radius: 12px;
+  background: #091d39;
+  aspect-ratio: 16/9;
+}
+.film div {
+  display: grid;
+  align-content: center;
+  gap: 6px;
+}
+.film button {
+  justify-content: flex-start;
+}
+@media (max-width: 740px) {
+  .film,
+  .labStats {
+    grid-template-columns: 1fr;
+  }
+  .labStats {
+    padding: 16px;
+    gap: 12px;
+  }
+  .labNav {
+    justify-content: space-between;
+    gap: 1px;
+  }
+  .labNav button {
+    font-size: 12px;
+    padding: 5px;
+  }
+  .demoLab h2 {
+    display: block;
+  }
+  .demoLab h2 svg {
+    margin-right: 6px;
+  }
+  .demoLab label {
+    min-width: 0;
+  }
+}

@@ -10,7 +10,10 @@ import { EconomicsModel } from "./Extras";
 import { colors, money } from "./ui";
 import scenarios from "./scenarios.json";
 
+import { StorageLab, ReceiptLab, Settlement } from "./Labs";
+const pages = ["Pricing", "Storage", "Receipts", "Stripe & AI"];
 function Preview() {
+  const [tab, choose] = useState(0);
   const [mask, setMask] = useState(7);
   const [revision, reset] = useState(0);
   const sample = scenarios[mask];
@@ -34,6 +37,7 @@ function Preview() {
         <button
           onClick={() => {
             setMask(7);
+            choose(0);
             reset((n) => n + 1);
           }}
         >
@@ -41,33 +45,52 @@ function Preview() {
           Reset
         </button>
       </div>
-      <div className="previewLead">
-        <small>Interactive demo · Sample data</small>
-        <h1>Share the dataset. Split the cost.</h1>
-        <p aria-live="polite">
-          {mask & 1 ? (
-            <>
-              Atlas AI pays <b>{money(orgs[0].allocated)}</b> per window.{" "}
-              {mask === 7
-                ? "Select Cirrus Compute below to see what happens when a team leaves."
-                : "Add " +
-                  (!(mask & 2) ? "Boreal Labs" : "Cirrus Compute") +
-                  " below to lower Atlas’s share."}
-            </>
-          ) : (
-            "Select Atlas AI below to see its share of the storage bill."
-          )}
-        </p>
+      <div className="labNav" role="group" aria-label="Explore CommonByte">
+        {pages.map((s, n) => (
+          <button key={s} aria-pressed={tab === n} onClick={() => choose(n)}>
+            {s}
+          </button>
+        ))}
       </div>
-      <fieldset key={revision} aria-label="Explore cooperative pricing">
-        <Economics d={data} act={toggle} />
-        <EconomicsModel />
-      </fieldset>
+      <div key={revision}>
+        <div hidden={tab !== 0}>
+          <div className="previewLead">
+            <small>
+              Interactive demo · $1 per 64 KiB block per sample window
+            </small>
+            <h1>Share the dataset. Split the cost.</h1>
+            <p aria-live="polite">
+              {mask & 1 ? (
+                <>
+                  Atlas AI pays <b>{money(orgs[0].allocated)}</b> per window.{" "}
+                  {mask === 7
+                    ? "Select Cirrus Compute below to see what happens when a team leaves."
+                    : "Add " +
+                      (!(mask & 2) ? "Boreal Labs" : "Cirrus Compute") +
+                      " below to lower Atlas’s share."}
+                </>
+              ) : (
+                "Select Atlas AI below to see its share of the storage bill."
+              )}
+            </p>
+          </div>
+          <fieldset key={revision} aria-label="Explore cooperative pricing">
+            <Economics d={data} act={toggle} />
+            <EconomicsModel />
+          </fieldset>
+        </div>
+        <div hidden={tab !== 1}>
+          <StorageLab />
+        </div>
+        <div hidden={tab !== 2}>
+          <ReceiptLab />
+        </div>
+        {tab === 3 && <Settlement />}
+      </div>
       <div className="previewNote">
         <p>
-          These sample projections use $1 per 64 KiB chunk per window. Changes
-          stay in this tab. The full walkthrough covers uploads, local AI and
-          Stripe sandbox payments.
+          Sample pricing and local browser experiments. See Stripe & AI for
+          recorded sandbox results.
         </p>
         <a className="button" href="./demo.mp4">
           <PlayCircle />

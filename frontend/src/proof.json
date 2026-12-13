@@ -1,0 +1,5 @@
+{
+  "key": "7ab9c3a4382cca3ee7e5e9c4f5592b3c756fdacb4921882eda7d4e8ff54bacd0",
+  "message": "{\"at\":\"2026-12-13T08:42:46.379075+00:00\",\"cents\":34,\"evidence\":\"segments/1\",\"exact_charge_units\":\"100/3\",\"id\":\"667bc661a9177459f546c4b33ad38408\",\"kind\":\"shared\",\"org\":\"A\",\"policy\":\"v1-100-1\",\"resource\":\"public/4a044680b7172ede9aafed07ab356a7a4115a061df404e3a18155917705f1964\",\"window\":1}",
+  "signature": "6829ad0c40b1de0f575231d4a422cffcb9dd5d4e8606de5c3bfb8287eabd8c4e196c1c228745b2397c79081c9191b10492fb1d2e4fda09821c45878478fcc406"
+}
