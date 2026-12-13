@@ -16,6 +16,7 @@ with sync_playwright() as p:
         page.set_default_timeout(4000)
         gate = page.get_by_role("button", name="Okay, continue to browser demo")
         expect(gate).to_be_visible()
+        expect(page.locator(".gateProof li")).to_have_count(7)
         expect(page.locator(".previewLead")).to_have_count(0)
         expect(page.locator(".gateProof")).to_contain_text("$0.34 Stripe Credit Note")
         assert page.evaluate("document.documentElement.scrollWidth") <= width

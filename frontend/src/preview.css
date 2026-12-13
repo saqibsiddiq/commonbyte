@@ -206,7 +206,7 @@ main.preview {
 main.gate {
   width: min(740px, 92%);
   margin: 0 auto;
-  padding: clamp(18px, 5vh, 54px) 0;
+  padding: clamp(14px, 2.5vh, 36px) 0;
 }
 .gateBrand,
 .gateChoices {
@@ -252,6 +252,19 @@ main.gate {
 .gateProof h2 {
   font-size: 18px;
   letter-spacing: -0.03em;
+}
+.gateProof ul {
+  margin: 10px 0 12px;
+  padding: 0 0 12px 19px;
+  border-bottom: 1px solid #d3e2f7;
+  line-height: 1.5;
+  font-weight: 500;
+}
+.gateProof li + li {
+  margin-top: 3px;
+}
+.gateProof li::marker {
+  color: var(--link);
 }
 .gateProof p {
   font-size: 14px;

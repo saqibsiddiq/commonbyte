@@ -31,16 +31,20 @@ function Welcome() {
         </p>
         <div className="gateProof">
           <h2>The full application runs locally</h2>
-          <p>
-            CommonByte stores files in tenant-isolated workspaces, shares
-            approved public blocks and signs time-weighted charges. Its local AI
-            auditor explains bills and forecasts savings from verified records.
-          </p>
+          <ul>
+            <li>Real file storage and deduplication</li>
+            <li>Dynamic usage-based pricing</li>
+            <li>Stripe sandbox payments and subscriptions</li>
+            <li>Payment failure recovery and credit notes</li>
+            <li>Signed webhook verification</li>
+            <li>Storage corruption detection and compensation</li>
+            <li>AI-powered billing analysis</li>
+          </ul>
           <p>
             In our Stripe sandbox, a declined <b>$4.00</b> payment succeeded on
-            retry. A signed webhook confirmed payment. We then damaged one
-            shared block. CommonByte blocked three affected downloads and issued
-            a <b>$0.34 Stripe Credit Note</b> for Atlas.
+            retry. A signed webhook confirmed payment. After we damaged one
+            shared block, CommonByte blocked three downloads and issued a{" "}
+            <b>$0.34 Stripe Credit Note</b> for Atlas.
           </p>
           <p>
             We also reconciled <b>150 metered units</b> with a{" "}
