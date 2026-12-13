@@ -50,3 +50,11 @@ hackathon: hackathon-link
 .PHONY: warm-ai
 warm-ai:
 	$(HACKATHON) -m scripts.warm_ai
+
+.PHONY: preview
+preview:
+	$(PY) -m scripts.demo_scenarios
+	cd frontend && npx --no-install vite build --config preview.config.mjs
+	mv frontend/dist/preview/preview.html frontend/dist/preview/index.html
+	cp $(firstword $(wildcard demo/CommonByte-Animated.mp4 artifacts/demo/CommonByte-Animated.mp4)) frontend/dist/preview/demo.mp4
+	touch frontend/dist/preview/.nojekyll

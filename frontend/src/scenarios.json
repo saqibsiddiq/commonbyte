@@ -1,0 +1,741 @@
+[
+  {
+    "rate": 100,
+    "orgs": [
+      {
+        "id": "A",
+        "name": "Atlas AI",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      },
+      {
+        "id": "B",
+        "name": "Boreal Labs",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      },
+      {
+        "id": "C",
+        "name": "Cirrus Compute",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      }
+    ],
+    "chunks": []
+  },
+  {
+    "rate": 100,
+    "orgs": [
+      {
+        "id": "A",
+        "name": "Atlas AI",
+        "logical": 524288,
+        "standard": 800,
+        "allocated": 800
+      },
+      {
+        "id": "B",
+        "name": "Boreal Labs",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      },
+      {
+        "id": "C",
+        "name": "Cirrus Compute",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      }
+    ],
+    "chunks": [
+      {
+        "scope": "A",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "A",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": "378822a46a21"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": "4a044680b717"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": "754c5d9f1b98"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": "9dcb92769435"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": "f18c585735f4"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": "fa46dc4266f5"
+      }
+    ]
+  },
+  {
+    "rate": 100,
+    "orgs": [
+      {
+        "id": "A",
+        "name": "Atlas AI",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      },
+      {
+        "id": "B",
+        "name": "Boreal Labs",
+        "logical": 458752,
+        "standard": 700,
+        "allocated": 700
+      },
+      {
+        "id": "C",
+        "name": "Cirrus Compute",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      }
+    ],
+    "chunks": [
+      {
+        "scope": "B",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": "378822a46a21"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": "4a044680b717"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": "754c5d9f1b98"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": "9dcb92769435"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": "f18c585735f4"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": "fa46dc4266f5"
+      }
+    ]
+  },
+  {
+    "rate": 100,
+    "orgs": [
+      {
+        "id": "A",
+        "name": "Atlas AI",
+        "logical": 524288,
+        "standard": 800,
+        "allocated": 500
+      },
+      {
+        "id": "B",
+        "name": "Boreal Labs",
+        "logical": 458752,
+        "standard": 700,
+        "allocated": 400
+      },
+      {
+        "id": "C",
+        "name": "Cirrus Compute",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      }
+    ],
+    "chunks": [
+      {
+        "scope": "A",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "A",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "B",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B"
+        ],
+        "h": "378822a46a21"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B"
+        ],
+        "h": "4a044680b717"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B"
+        ],
+        "h": "754c5d9f1b98"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B"
+        ],
+        "h": "9dcb92769435"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B"
+        ],
+        "h": "f18c585735f4"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B"
+        ],
+        "h": "fa46dc4266f5"
+      }
+    ]
+  },
+  {
+    "rate": 100,
+    "orgs": [
+      {
+        "id": "A",
+        "name": "Atlas AI",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      },
+      {
+        "id": "B",
+        "name": "Boreal Labs",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      },
+      {
+        "id": "C",
+        "name": "Cirrus Compute",
+        "logical": 393216,
+        "standard": 600,
+        "allocated": 600
+      }
+    ],
+    "chunks": [
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "C"
+        ],
+        "h": "378822a46a21"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "C"
+        ],
+        "h": "4a044680b717"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "C"
+        ],
+        "h": "754c5d9f1b98"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "C"
+        ],
+        "h": "9dcb92769435"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "C"
+        ],
+        "h": "f18c585735f4"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "C"
+        ],
+        "h": "fa46dc4266f5"
+      }
+    ]
+  },
+  {
+    "rate": 100,
+    "orgs": [
+      {
+        "id": "A",
+        "name": "Atlas AI",
+        "logical": 524288,
+        "standard": 800,
+        "allocated": 500
+      },
+      {
+        "id": "B",
+        "name": "Boreal Labs",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      },
+      {
+        "id": "C",
+        "name": "Cirrus Compute",
+        "logical": 393216,
+        "standard": 600,
+        "allocated": 300
+      }
+    ],
+    "chunks": [
+      {
+        "scope": "A",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "A",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "C"
+        ],
+        "h": "378822a46a21"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "C"
+        ],
+        "h": "4a044680b717"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "C"
+        ],
+        "h": "754c5d9f1b98"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "C"
+        ],
+        "h": "9dcb92769435"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "C"
+        ],
+        "h": "f18c585735f4"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "C"
+        ],
+        "h": "fa46dc4266f5"
+      }
+    ]
+  },
+  {
+    "rate": 100,
+    "orgs": [
+      {
+        "id": "A",
+        "name": "Atlas AI",
+        "logical": 0,
+        "standard": 0,
+        "allocated": 0
+      },
+      {
+        "id": "B",
+        "name": "Boreal Labs",
+        "logical": 458752,
+        "standard": 700,
+        "allocated": 400
+      },
+      {
+        "id": "C",
+        "name": "Cirrus Compute",
+        "logical": 393216,
+        "standard": 600,
+        "allocated": 300
+      }
+    ],
+    "chunks": [
+      {
+        "scope": "B",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B",
+          "C"
+        ],
+        "h": "378822a46a21"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B",
+          "C"
+        ],
+        "h": "4a044680b717"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B",
+          "C"
+        ],
+        "h": "754c5d9f1b98"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B",
+          "C"
+        ],
+        "h": "9dcb92769435"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B",
+          "C"
+        ],
+        "h": "f18c585735f4"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B",
+          "C"
+        ],
+        "h": "fa46dc4266f5"
+      }
+    ]
+  },
+  {
+    "rate": 100,
+    "orgs": [
+      {
+        "id": "A",
+        "name": "Atlas AI",
+        "logical": 524288,
+        "standard": 800,
+        "allocated": 400
+      },
+      {
+        "id": "B",
+        "name": "Boreal Labs",
+        "logical": 458752,
+        "standard": 700,
+        "allocated": 300
+      },
+      {
+        "id": "C",
+        "name": "Cirrus Compute",
+        "logical": 393216,
+        "standard": 600,
+        "allocated": 200
+      }
+    ],
+    "chunks": [
+      {
+        "scope": "A",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "A",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "B",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "B"
+        ],
+        "h": ""
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B",
+          "C"
+        ],
+        "h": "378822a46a21"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B",
+          "C"
+        ],
+        "h": "4a044680b717"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B",
+          "C"
+        ],
+        "h": "754c5d9f1b98"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B",
+          "C"
+        ],
+        "h": "9dcb92769435"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B",
+          "C"
+        ],
+        "h": "f18c585735f4"
+      },
+      {
+        "scope": "public",
+        "size": 65536,
+        "healthy": true,
+        "owners": [
+          "A",
+          "B",
+          "C"
+        ],
+        "h": "fa46dc4266f5"
+      }
+    ]
+  }
+]
