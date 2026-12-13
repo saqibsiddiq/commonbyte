@@ -1,0 +1,124 @@
+1
+00:00:00,000 --> 00:00:04,958
+What if a seventy dollar storage bill fell to forty nine, with the same files?
+
+2
+00:00:05,000 --> 00:00:10,250
+Meet Common Byte. When teams share public data, they share the savings too.
+
+3
+00:00:10,292 --> 00:00:15,958
+Imagine three research labs using the same six hundred gigabyte image dataset.
+
+4
+00:00:16,000 --> 00:00:20,458
+Each lab also has a hundred gigabytes of private experiments.
+
+5
+00:00:20,500 --> 00:00:26,042
+Storing three complete copies takes twenty one hundred gigabytes. Watch the blue blocks.
+
+6
+00:00:26,083 --> 00:00:32,167
+Keep one public copy, plus three private workspaces. Now you store nine hundred gigabytes.
+
+7
+00:00:32,208 --> 00:00:36,875
+Here's one lab's monthly bill at an illustrative ten cents per gigabyte.
+
+8
+00:00:36,917 --> 00:00:42,625
+Alone, seven hundred gigabytes cost seventy dollars. Sharing cuts storage to thirty.
+
+9
+00:00:42,667 --> 00:00:47,375
+Add nineteen dollars for membership. That's forty nine dollars in total.
+
+10
+00:00:47,417 --> 00:00:52,958
+Each lab could save twenty one dollars a month, or two hundred fifty two dollars a year.
+
+11
+00:00:53,000 --> 00:00:59,167
+Check your overlap first. With just sixty gigabytes shared, the fee outweighs the savings.
+
+12
+00:00:59,208 --> 00:01:05,042
+Model hosts could share licensed weights. Mapping teams could share open satellite imagery.
+
+13
+00:01:05,083 --> 00:01:12,000
+Only approved content qualifies. Today, our prototype supports one curated dataset, Orion.
+
+14
+00:01:12,042 --> 00:01:17,458
+Private uploads stay separate by organization. Sync sends only the missing pieces.
+
+15
+00:01:17,500 --> 00:01:22,750
+Search your files, inspect each piece, and verify the file before downloading.
+
+16
+00:01:22,792 --> 00:01:28,875
+Now watch the actual demo. Atlas starts at eight dollars. Two more owners bring it down to four.
+
+17
+00:01:28,917 --> 00:01:34,167
+What if the third owner joins halfway through? Earlier usage keeps its price.
+
+18
+00:01:34,208 --> 00:01:39,667
+Half at five dollars, half at four. Atlas owes four fifty for that window.
+
+19
+00:01:39,708 --> 00:01:46,083
+In the trust center, signed receipts reveal tampering. Replaying usage gets rejected.
+
+20
+00:01:46,125 --> 00:01:52,458
+Next, real Stripe sandbox results. A draft must match the ledger before finalization.
+
+21
+00:01:52,500 --> 00:01:58,375
+Atlas's four dollar payment failed. A retry succeeded, confirmed by a signed webhook.
+
+22
+00:01:58,417 --> 00:02:04,417
+Then we damaged one shared block. Three files failed verification. Downloads were blocked.
+
+23
+00:02:04,458 --> 00:02:11,125
+After repair, the files passed. A Stripe credit note reduced Atlas's net cost to three sixty six.
+
+24
+00:02:11,167 --> 00:02:16,833
+Boreal's credit arrived before payment, so it paid just two dollars and sixty six cents.
+
+25
+00:02:16,875 --> 00:02:23,125
+Each customer gets one storage billing route. Choose controlled invoices or native Stripe metering.
+
+26
+00:02:23,167 --> 00:02:29,750
+Stripe tracked a hundred fifty units. With membership, the renewal preview matched our ledger exactly.
+
+27
+00:02:29,792 --> 00:02:36,917
+Ask our local A I what changed. Compare signed bills, investigate failures, and forecast the next window.
+
+28
+00:02:36,958 --> 00:02:41,333
+Ask a follow up. Two more owners could save eighty cents in this demo.
+
+29
+00:02:41,375 --> 00:02:47,750
+The engine checks hashes and calculates every cent. A I can't change invoices or authorize payments.
+
+30
+00:02:47,792 --> 00:02:53,167
+Operators can model margins, manage organizations, and track settlements.
+
+31
+00:02:53,208 --> 00:02:58,875
+Bring one public dataset and your current bill. Test the savings in a Common Byte pilot.
+
